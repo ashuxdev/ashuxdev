@@ -1,18 +1,69 @@
-# 💫 About Me:
-I specialize in Guidance, Navigation & Control (GNC), with expertise in flight dynamics, control systems, state estimation, and autonomous aerospace systems. My work focuses on developing high-performance algorithms and simulation software for rockets, spacecraft, and autonomous flight vehicles using Python, C++, and modern engineering tools.<br>
+## Infrastructure & Reliability
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=ashuxdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263027405%3Fu%3Dfca13e169e22abaec6a5d6019c013f734b71a62e%26v%3D4" alt="Ashutosh Patil GitHub profile" />
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vayuxashutosh) 
+**Ashutosh Patil** · DevOps Engineer | Site Reliability Engineer
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ashuxdev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ashuxdev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ashuxdev&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Engineering Principles
 
----
-[![](https://komarev.com/ghpvc/?username=ashuxdev&icon=0&color=0)](https://visitcount.itsvg.in)
+<pre><code>ROLE         = DevOps Engineer / SRE
+FOCUS        = Cloud Infrastructure & Automation
+SPECIALITY   = Reliability, Security & Performance
+LOCATION     = Maharashtra, India</code></pre>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Building reliable, secure, and scalable infrastructure through automation, containerization, cloud technologies, and modern Site Reliability Engineering practices.
+
+## Uptime in Motion
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ashuxdev&theme=github-dark" alt="GitHub contribution activity" />
+</p>
+
+## Service Signals
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ashuxdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263027405%3Fu%3Dfca13e169e22abaec6a5d6019c013f734b71a62e%26v%3D4" alt="GitHub statistics" />
+</p>
+
+## Infrastructure Shipped
+
+- **[PayShield](https://github.com/ashuxdev/PayShield)** — Enterprise-grade fintech platform focused on payment reliability, cloud security, DevOps automation, Kubernetes, observability, and Site Reliability Engineering practices.
+- **[2D-Rocket-Trajectory-Simulator](https://github.com/ashuxdev/2D-Rocket-Trajectory-Simulator)** — A Python-based scientific computing project featuring trajectory simulation, numerical integration, modular architecture, and automated testing.
+- **[ashuxdev](https://github.com/ashuxdev/ashuxdev)** — My GitHub profile repository, showcasing my technical interests, engineering projects, and continuous learning.
+
+## Platform Toolkit
+
+<p><code>ashuxdev@github:~$ toolbox --list</code></p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ashuxdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263027405%3Fu%3Dfca13e169e22abaec6a5d6019c013f734b71a62e%26v%3D4" alt="DevOps technology stack" />
+</p>
+
+### Core Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,git,github,githubactions,python,bash,nginx,postgres,redis,prometheus,grafana,terraform" alt="DevOps and infrastructure technologies" />
+</p>
+
+## Reliability Engineering
+
+- **Infrastructure as Code:** Automating infrastructure provisioning and configuration.
+- **CI/CD Automation:** Building efficient and reliable deployment pipelines.
+- **Containerization:** Packaging and deploying applications with Docker and Kubernetes.
+- **Monitoring & Observability:** Tracking system health, performance, and availability.
+- **Security & Reliability:** Applying secure configuration, access control, and reliability-focused engineering practices.
+- **Performance Optimization:** Identifying bottlenecks and improving infrastructure efficiency.
+
+## Keep It Moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ashuxdev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F263027405%3Fu%3Dfca13e169e22abaec6a5d6019c013f734b71a62e%26v%3D4" alt="Connect with Ashutosh Patil" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ashuxdev">GitHub</a>
+</p>
+
+<p align="center"><sub>Ashutosh Patil · DevOps Engineer | Site Reliability Engineering</sub></p>
